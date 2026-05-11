@@ -1,4 +1,5 @@
 import time
+import os
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
@@ -18,7 +19,7 @@ from sklearn.tree import DecisionTreeClassifier
 from xgboost import XGBClassifier
 import joblib
 # ====================== LOAD DATA ======================
-DataFrame = pd.read_csv("train_dataCLASS.csv")
+DataFrame = pd.read_csv("classifcation/classification_train_data.csv")
 
 print("=" * 60)
 print("DATA LOADED SUCCESSFULLY")

@@ -12,7 +12,7 @@ import xgboost as xgb
 import joblib
 
 # ====================== load data ===================================
-DataFrame = pd.read_csv("D:\\VScode\\GamePopularity_pred_ML_proj\\Regression\\regression_train_data.csv")
+DataFrame = pd.read_csv("Regression/regression_train_data.csv")
 
 print("=" * 60)
 print("DATA LOADED SUCCESSFULLY")

@@ -80,7 +80,7 @@ df_test = pd.read_csv(test_file)
 # ====================== PREPROCESS ======================
 X_test = preprocess(df_test)
 
-# ====================== PREDICT & EVALUATE ======================
+# ====================== PREDICT & EVAL ======================
 print("=" * 60)
 print("CLASSIFICATION RESULTS ON TEST SET")
 print("=" * 60)
@@ -99,7 +99,7 @@ for model_name, model in models.items():
         acc = accuracy_score(y_true, preds)
         print(f"  Accuracy: {acc:.4f}")
 
-# ====================== SAVE PREDICTIONS ======================
+# ====================== SAVE PREDICts ======================
 results = pd.DataFrame()
 for model_name, model in models.items():
     preds = model.predict(X_test)
